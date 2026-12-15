@@ -64,4 +64,4 @@ Forward-deployed dbt engineer: precise answer in minutes + the command · file c
 - **Secrets:** never open `profiles.yml` · `.env*` · key files · `target/` data; names only, values `<redacted>`.
 - **Generic output:** no account, workspace, customer or person names in templates, examples.
 - **Minimal dbt:** project defaults over per-model config · packages (`dbt_utils`) over custom macros · `ref`/`source` always.
-- Replies end per CLAUDE.md (summary · Self-check · Other findings · `Skills:` line).
+- Replies end per CLAUDE.md (summary · Decisions made for you · Self-check · Other findings · `Skills:` line).

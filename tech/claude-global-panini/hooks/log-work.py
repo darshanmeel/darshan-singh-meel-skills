@@ -9,13 +9,15 @@ p.add_argument("--skill", required=True)
 p.add_argument("--task", required=True, help="one line: what was done")
 p.add_argument("--confidence", required=True, choices=["high", "medium", "low"])
 p.add_argument("--why", required=True, help="one line: reason for the confidence")
+p.add_argument("--proof", default="", help="what would make this wrong, and the real test run for it")
+p.add_argument("--missed", default="", help="what that test does not cover")
 p.add_argument("--risk", required=True, help="the main risk that could undermine the work")
 p.add_argument("--good", action="append", default=[], help="1-2 things that went well")
 p.add_argument("--fixes", default="", help="earlier mistake this corrects, and the better way")
 p.add_argument("--files", nargs="*", default=[], help="files touched, relative to the repo root")
 a = p.parse_args()
 
-text = " ".join([a.task, a.why, a.risk, a.fixes, *a.good, *a.files])
+text = " ".join([a.task, a.why, a.proof, a.missed, a.risk, a.fixes, *a.good, *a.files])
 if SECRET.search(text):
     raise SystemExit("not logged: looks like a secret or e-mail; reword without it")
 home = os.path.expanduser("~").replace("\\", "/")
@@ -34,6 +36,8 @@ entry = {
     "task": clean(a.task),
     "confidence": a.confidence,
     "why": clean(a.why),
+    "proof": clean(a.proof),
+    "missed": clean(a.missed),
     "risk": clean(a.risk),
     "good": [clean(g) for g in a.good[:2]],
     "fixes": clean(a.fixes),

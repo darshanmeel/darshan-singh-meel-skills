@@ -327,7 +327,7 @@ def merge(root, graph, src, tmp, meta, mod, add, dele, ren, own, changed, by_fil
             keepN[i] = old[i] if i in old and old[i][0] == v[0] else v
     left = {n.get("path") for n, _ in keepN.values() if n.get("type") not in ("folder", "repo")}
     keepN = {i: v for i, v in keepN.items() if v[0].get("type") != "folder" or v[0].get("path") in (None, "", ".")
-             or any(f and f.startswith(v[0]["path"] + "/") for f in left)}
+             or any(f and f.startswith(v[0]["path"] + "/") for f in left) or (root / v[0]["path"]).is_dir()}
     ownedids = {i for i, (n, _) in list(old.items()) + list(newN.items()) if owned(n)}
     # --files-from returns edges from or to the changed files only: other edges of owned meaning stay as they were
     keepE = [(e, l) for e, l in oldE2 if evp(e.get("evidence")) not in own and not touch(e, pid if by_files else ownedids)]

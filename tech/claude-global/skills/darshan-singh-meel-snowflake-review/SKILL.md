@@ -26,7 +26,7 @@ Find what makes a Snowflake answer wrong or unsafe: a view or column that does n
 4. **Checklist** - walk `references/checklist.md` areas 1-10 for every query; for apps add area 11, for dbt models area 12.
 5. **Names** - list every `view.column` pair, table function and SHOW column the work uses (a script over the SQL text). A pair is `ok` only if a catalogue query in `<snowflake skill dir>/references/` reads that column from that view; a bare column name found under another view proves nothing. Otherwise open the view's docs page. Mark each `ok` · `wrong` · `renamed/deprecated` · `not verified`.
 6. **Report** - `reviews/darshan-singh-meel-snowflake-review-<YYYY-MM-DD-HHMM>.md` from `references/format.md`; add `/reviews/` to `.gitignore` when the folder is first created. Reply: verdict, counts, the Must lines, report path.
-7. **Self-check** - the reply ends with the CLAUDE.md Self-check (confidence · main risk · went well), logged with `python ~/.claude/hooks/log-work.py --skill darshan-singh-meel-snowflake-review …`.
+7. **Self-check** - the reply ends with the CLAUDE.md Self-check (confidence · proof · missed · main risk · went well), logged with `python ~/.claude/hooks/log-work.py --skill darshan-singh-meel-snowflake-review …`.
 
 ## Severity
 - **Must:** a wrong number or a wrong conclusion is likely (double counting, used credits presented as the bill, window past retention, missing filter on deleted objects, a view that does not exist), a statement that writes or changes state in a file meant for Claude to run, a secret, personal data sent where it should not go, "not visible" reported as zero.

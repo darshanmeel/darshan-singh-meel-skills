@@ -61,7 +61,7 @@ Every text Claude produces opens with its point and carries only words the reade
 - Repeating the lede as a closing summary or a second "Summary" block. In a chat reply the opening result is the summary the global end-of-reply order asks for; the end adds only what changed after it.
 - Word, line or sentence length targets for our own prose.
 - **Shallow cuts** - removing depth the reader needs. Runbooks, Technical docs, KT and architecture evidence keep every step, value and `path:line`; brevity shortens each sentence and the top layer, never the content.
-- Overriding the global rules: author voice, no chat in output, the end-of-reply order (summary, Self-check, Other findings, `Skills:` line) stay and win.
+- Overriding the global rules: author voice, no chat in output, the end-of-reply order (summary, Decisions made for you, Self-check, Other findings, `Skills:` line) stay and win.
 
 ## Checker
 - `python scripts/check_brevity.py <file-or-folder> [--strict]` - heuristic advice for `.md` and `.html`: missing lede, a lede of only history or method above a verdict (buried point), filler phrases (EN and DE, one line per block), very long paragraphs, duplicated summary blocks.
