@@ -75,7 +75,7 @@
 | Write, edit, debug, refactor code | `darshan-singh-meel-code` |
 | Review code (diff, PR, commit, files, repo) | `darshan-singh-meel-review` |
 | Review v2 (fixed report: main review, then a detailed section per file with Must/Should findings) — only when I say "v2" | `darshan-singh-meel-review-v2` |
-| Rules review: does finished work follow the written rules (CLAUDE.md files, rules of the skill used)? Only that, by an agent that did not build it; once after each finished piece of work, before the release | `darshan-singh-meel-rules-review` |
+| Rules review: does finished work follow the written rules (CLAUDE.md files, rules of the skill used)? Only that; runs with every review | `darshan-singh-meel-rules-review` |
 | Docs: READMEs, KT, design docs, user guides, runbooks | `darshan-singh-meel-docs` |
 | Docs, version 2 (fixed builder: same structure every run) — only when I say "v2" | `darshan-singh-meel-docs-v2` |
 | Docs v3 (diagrams from the diagram skills) — only when I say "v3" | `darshan-singh-meel-docs-v3` |
@@ -100,6 +100,7 @@
 | dbt: all dbt work — models, incrementals, snapshots, tests, macros, slim CI, performance and cost, lineage and impact, project health, debugging / review one | `darshan-singh-meel-dbt` / `darshan-singh-meel-dbt-review` |
 | Cross-stack data rules: SQL, Spark, Delta, Athena, Iceberg, Python, Airflow, ADF, Terraform, cloud storage, RBAC, governance, pinned versions, official docs — also loaded with the Snowflake, Databricks and dbt skills | `darshan-singh-meel-data-platform` (alongside the skills above) |
 
+- **Every review also runs `darshan-singh-meel-rules-review`** (code, docs, design, blog, any `-review` skill), as an extra agent that did not build the work and does nothing else. Its verdict stands beside the other one; a broken Must is fixed before the commit or release.
 - Before a non-trivial task, check `~/.claude/skills` and `./.claude/skills` for a fitting skill and use it.
 - Missing a skill that would clearly help? Tell me its name, what it does, and why; create it in `./.claude/skills/<name>/SKILL.md` only after I approve. One skill, one job.
 

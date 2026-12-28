@@ -73,7 +73,7 @@ Sūtra style: each heading sets scope for the lines under it. `→` = then/becom
 | Write · edit · debug · refactor | `darshan-singh-meel-code` |
 | Review (diff, PR, commit, files, repo) | `darshan-singh-meel-review` |
 | Review v2 (fixed report: main review, then per-file detail for Must/Should) — only when I say "v2" | `darshan-singh-meel-review-v2` |
-| Rules review: finished work vs written rules (CLAUDE.md files · rules of the skill used), nothing else; other agent than the builder; once per finished piece of work, before release | `darshan-singh-meel-rules-review` |
+| Rules review: finished work vs written rules (CLAUDE.md files · rules of the skill used), nothing else; runs with every review | `darshan-singh-meel-rules-review` |
 | Docs (README, KT, design, user guide, runbook) | `darshan-singh-meel-docs` |
 | Docs v2 (fixed builder, same structure every run) — only when I say "v2" | `darshan-singh-meel-docs-v2` |
 | Tech summary: mid-depth tech doc — components · main flows · data model · stack · deploy · risks (~10 min) | `darshan-singh-meel-docs-tech-summary` |
@@ -94,6 +94,7 @@ Sūtra style: each heading sets scope for the lines under it. `→` = then/becom
 | Databricks SME, answers in minutes: cost/DBUs · compute · performance · which queries join which tables on which columns · lineage, what breaks · job failures · UC grants, audit logs · audit-type apps; read-only system-table SQL → notebook · screen · `.sql` · its review | `darshan-singh-meel-databricks` · `darshan-singh-meel-databricks-review` |
 | dbt, all work: models · incrementals · snapshots · tests · macros · slim CI · perf/cost · lineage, impact · project health · debugging · its review | `darshan-singh-meel-dbt` · `darshan-singh-meel-dbt-review` |
 | Cross-stack data rules: SQL, Spark, Delta, Athena, Iceberg, Python, Airflow, ADF, Terraform, storage, RBAC, governance, pinned versions, official docs; also with Snowflake · Databricks · dbt skills | `darshan-singh-meel-data-platform` (+ above) |
+- **Every review (code · docs · design · blog · any `-review` skill) also runs `darshan-singh-meel-rules-review`**: extra agent, not the builder, nothing else. Verdict beside the other one; broken Must fixed before commit or release.
 - Non-trivial task → check `~/.claude/skills`, `./.claude/skills` first.
 - Missing useful skill → propose name · job · why; create in `./.claude/skills/<name>/` only after yes. One skill, one job.
 

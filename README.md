@@ -35,7 +35,7 @@ Restart Claude Code. Files with the same names in `~/.claude/` are overwritten: 
 | `code` | Write, edit, debug, refactor; changed tests first, then offer the full suite |
 | `review` | Code review: correctness, security, performance, design, AI slop |
 | `review-v2` | Code review with a fixed HTML report from a JSON spec: main review, then a detailed section per file with Must/Should findings, diagrams only where they help |
-| `rules-review` | Checks one thing only: does finished work follow the written rules (CLAUDE.md files, the files they point to, the rules of the skill used); quotes each broken rule, counts repeats, names rules that need a script or hook |
+| `rules-review` | Checks one thing only: does finished work follow the written rules (CLAUDE.md files, the files they point to, the rules of the skill used); quotes each broken rule, counts repeats, names rules that need a script or hook; runs with every review |
 | `docs` | Diagram-first docs (v1): READMEs, KT, design docs, user guides, runbooks |
 | `docs-v2` | Docs from any repo's knowledge graph: fixed inventory → plan → builder + checks; same structure every run |
 | `docs-v3` | Docs v2 plus diagrams from the diagram skills: a `diagram` block takes any registered type as inline SVG (Mermaid for Markdown and Confluence), preferred diagram per section and repo kind; only on "v3" |
