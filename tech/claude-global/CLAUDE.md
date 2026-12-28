@@ -75,6 +75,7 @@
 | Write, edit, debug, refactor code | `darshan-singh-meel-code` |
 | Review code (diff, PR, commit, files, repo) | `darshan-singh-meel-review` |
 | Review v2 (fixed report: main review, then a detailed section per file with Must/Should findings) — only when I say "v2" | `darshan-singh-meel-review-v2` |
+| Rules review: does finished work follow the written rules (CLAUDE.md files, rules of the skill used)? Only that, by an agent that did not build it; once after each finished piece of work, before the release | `darshan-singh-meel-rules-review` |
 | Docs: READMEs, KT, design docs, user guides, runbooks | `darshan-singh-meel-docs` |
 | Docs, version 2 (fixed builder: same structure every run) — only when I say "v2" | `darshan-singh-meel-docs-v2` |
 | Docs v3 (diagrams from the diagram skills) — only when I say "v3" | `darshan-singh-meel-docs-v3` |
