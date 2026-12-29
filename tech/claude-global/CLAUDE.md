@@ -76,6 +76,7 @@
 | Review code (diff, PR, commit, files, repo) | `darshan-singh-meel-review` |
 | Review v2 (fixed report: main review, then a detailed section per file with Must/Should findings) — only when I say "v2" | `darshan-singh-meel-review-v2` |
 | Rules review: does finished work follow the written rules (CLAUDE.md files, rules of the skill used)? Only that; runs with every review | `darshan-singh-meel-rules-review` |
+| Dead code, stale comments, leftover tests ("termite", "clean sweep"): found, checked by 2 to 3 agents, reported; never deleted | `darshan-singh-meel-termite` |
 | Docs: READMEs, KT, design docs, user guides, runbooks | `darshan-singh-meel-docs` |
 | Docs, version 2 (fixed builder: same structure every run) — only when I say "v2" | `darshan-singh-meel-docs-v2` |
 | Docs v3 (diagrams from the diagram skills) — only when I say "v3" | `darshan-singh-meel-docs-v3` |

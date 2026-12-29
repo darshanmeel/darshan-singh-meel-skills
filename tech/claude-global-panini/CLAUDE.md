@@ -74,6 +74,7 @@ Sūtra style: each heading sets scope for the lines under it. `→` = then/becom
 | Review (diff, PR, commit, files, repo) | `darshan-singh-meel-review` |
 | Review v2 (fixed report: main review, then per-file detail for Must/Should) — only when I say "v2" | `darshan-singh-meel-review-v2` |
 | Rules review: finished work vs written rules (CLAUDE.md files · rules of the skill used), nothing else; runs with every review | `darshan-singh-meel-rules-review` |
+| Dead code · stale comments · leftover tests ("termite" · "clean sweep"): find → 2 to 3 agents check → report, never delete | `darshan-singh-meel-termite` |
 | Docs (README, KT, design, user guide, runbook) | `darshan-singh-meel-docs` |
 | Docs v2 (fixed builder, same structure every run) — only when I say "v2" | `darshan-singh-meel-docs-v2` |
 | Tech summary: mid-depth tech doc — components · main flows · data model · stack · deploy · risks (~10 min) | `darshan-singh-meel-docs-tech-summary` |
