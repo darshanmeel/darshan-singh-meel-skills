@@ -60,6 +60,7 @@
 
 ## Code style
 - Simplest solution that works. No over-engineering, no features I didn't ask for.
+- **Code, not agent:** before an agent (you, a subagent, a planned AI feature) does a step that comes again or must be exact, ask: can software on this machine do it? Counting, comparing, formatting, checking, retrying → a script, SQL, test or hook, the existing one first. AI finds the rule once, code runs it from then on. Keep the script when the step comes again. A whole feature or workflow → `darshan-singh-meel-code-not-agent`.
 - One file if it fits (~200 lines). Plain functions, flat structure, short clear names.
 - No classes, frameworks, config systems, or abstractions unless clearly needed. Standard library first.
 - Comments only for a non-obvious "why". No excessive error handling, logging, or validation unless asked.
@@ -77,6 +78,7 @@
 | Review v2 (fixed report: main review, then a detailed section per file with Must/Should findings) — only when I say "v2" | `darshan-singh-meel-review-v2` |
 | Rules review: does finished work follow the written rules (CLAUDE.md files, rules of the skill used)? Only that; runs with every review | `darshan-singh-meel-rules-review` |
 | Dead code, stale comments, leftover tests ("termite", "clean sweep"): found, checked by 2 to 3 agents, reported; never deleted | `darshan-singh-meel-termite` |
+| Can this be software instead of an agent? Per step: local code, agent, or agent once and then code; judges, builds nothing | `darshan-singh-meel-code-not-agent` |
 | Docs: READMEs, KT, design docs, user guides, runbooks | `darshan-singh-meel-docs` |
 | Docs, version 2 (fixed builder: same structure every run) — only when I say "v2" | `darshan-singh-meel-docs-v2` |
 | Docs v3 (diagrams from the diagram skills) — only when I say "v3" | `darshan-singh-meel-docs-v3` |

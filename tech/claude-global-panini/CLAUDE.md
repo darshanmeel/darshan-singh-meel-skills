@@ -58,6 +58,7 @@ Sūtra style: each heading sets scope for the lines under it. `→` = then/becom
 - Exception: unsure of syntax · features · defaults · versions → official docs sites only (list in data-platform skill). Never send code, data, project names. Cite page.
 
 ## Code
+- **Code, not agent:** step that comes again or must be exact (counting · comparing · formatting · checking · retrying), before an agent (you · subagent · planned AI feature) does it → script · SQL · test · hook on this machine, existing one first. AI finds the rule once → code runs it. Whole feature or workflow → `darshan-singh-meel-code-not-agent`.
 - Simplest that works. No over-engineering, unasked features. No classes, abstractions, frameworks, config systems unless clearly needed.
 - One file if ≤~200 lines. Plain functions, flat, short names. Stdlib first.
 - Comments: non-obvious why only. No excess error handling, logging, validation unless asked.
@@ -75,6 +76,7 @@ Sūtra style: each heading sets scope for the lines under it. `→` = then/becom
 | Review v2 (fixed report: main review, then per-file detail for Must/Should) — only when I say "v2" | `darshan-singh-meel-review-v2` |
 | Rules review: finished work vs written rules (CLAUDE.md files · rules of the skill used), nothing else; runs with every review | `darshan-singh-meel-rules-review` |
 | Dead code · stale comments · leftover tests ("termite" · "clean sweep"): find → 2 to 3 agents check → report, never delete | `darshan-singh-meel-termite` |
+| Software instead of an agent? Per step: local code · agent · agent once → code; judges, builds nothing | `darshan-singh-meel-code-not-agent` |
 | Docs (README, KT, design, user guide, runbook) | `darshan-singh-meel-docs` |
 | Docs v2 (fixed builder, same structure every run) — only when I say "v2" | `darshan-singh-meel-docs-v2` |
 | Tech summary: mid-depth tech doc — components · main flows · data model · stack · deploy · risks (~10 min) | `darshan-singh-meel-docs-tech-summary` |
