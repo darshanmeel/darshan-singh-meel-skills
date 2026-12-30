@@ -9,7 +9,7 @@ argument-hint: [folder | since-last | nothing = whole repo]
 It lives on dead wood, but this one only marks it. Code nobody uses slows every change and misleads the next reader. This skill finds it, has it checked twice, and shows a human only what holds.
 
 ## Hard rules
-- **Find only.** Never delete, edit, move or commit code, not even an obvious case. The human decides; the removal is a new task for `darshan-singh-meel-code`.
+- **Find only.** Never delete, edit, move or commit code, not even an obvious case. The run marks each item in the report with its place and the reason, other agents verify it, and it ends there. The human takes the action.
 - **Nothing unverified reaches the human.** An item is shown only when every verifier called it dead. "Used" or "cannot tell" from one of them takes it out; the report gives only how many were taken out.
 - **"No search hit" is a candidate, not a proof.** Names are also built at run time, registered, read from config, or called from outside the repo.
 - **A failing or skipped test is not a dead test.** Dead is a test whose tested feature is gone.
@@ -37,7 +37,8 @@ It lives on dead wood, but this one only marks it. Code nobody uses slows every 
    - Each answers per item: `used` (place), `dead` (what was searched, and the commit that removed the last user where there is one) or `cannot tell` (what is missing).
    - No agents available → report nothing as dead; say that the check could not run.
 6. **Keep only items every verifier called dead.** Open each place once more yourself: the file and line still fit.
-7. **Report** to `reviews/termite-<YYYY-MM-DD-HHMM>.md` (git-ignored). The reply: the lede, the first 10 items, the path. Then ask which to remove; nothing is removed in this run.
+7. **Report** to `reviews/termite-<YYYY-MM-DD-HHMM>.md` (git-ignored). The reply: the lede, the first 10 items, the path. Nothing is removed in this run: the removal is a new task.
+8. **The report stands alone.** The human checks it and may hand it to another session (`darshan-singh-meel-code`), so each row says what to remove, why it is dead and what else to change. That session verifies each item once more against today's code before it removes anything.
 
 ## Report
 ```

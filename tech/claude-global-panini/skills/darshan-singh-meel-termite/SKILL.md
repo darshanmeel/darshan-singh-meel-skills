@@ -8,7 +8,7 @@ argument-hint: [folder | since-last | nothing = whole repo]
 Marks dead wood, eats none. Finds code nobody uses · other agents check it · a human sees only what holds.
 
 ## Hard rules
-- **Find only:** never delete · edit · move · commit code, not even an obvious case. Human decides; removal = new task for `darshan-singh-meel-code`.
+- **Find only:** never delete · edit · move · commit code, not even an obvious case. Run = mark in report (place + reason) → other agents verify → end. Human takes the action: checks the report, may hand it to another session (`darshan-singh-meel-code`), which verifies each item again before removal.
 - **Nothing unverified reaches the human:** shown = every verifier says dead. One "used" or "cannot tell" → out, only counted.
 - **No search hit = candidate, not proof:** names are built at run time · registered · read from config · called from outside.
 - **Failing or skipped test ≠ dead test.** Dead = its feature is gone.
